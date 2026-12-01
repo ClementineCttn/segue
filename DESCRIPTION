@@ -1,16 +1,28 @@
 Package: segue
 Type: Package
-Title: What the Package Does (Title Case)
+Title: This package assists users with the selection, computation and visualisation of urban segregation
 Version: 0.1.0
 Authors@R: c(
     person(
-      "Jane", "Doe",
-      email = "jane@example.com",
+      "Cottineau-Mugadza", "Clémentine",
+      email = "c.cottineau@tudelft.nl",
       role = c("aut", "cre")
+    ),
+    person(
+      "Forgaci", "Claudiu",
+      email = "c.forgaci@tudelft.nl",
+      role = c("aut")
+    ),
+    person(
+      "Urria Yáñez", "Ignacio",
+      email = "I.A.UrriaYanez@tudelft.nl",
+      role = c("aut")
     )
   )
-Description: More about what it does (maybe more than one line).
-    Continuation lines should be indented.
+Description: This package is a community-led initiative to assist with segregation measure selection, computation, visualization and/or analysis. 
+    Measure selection is supported by filtering functions and an segregation index inventory. 
+    Segregation computation relies on an integrated framework proposed by sean reardon, whereby most segregation indices consist in a proximity function and a diversity function of the local environment function, which depending on the category type of the variables at hand, can produce absolute or relative measures of segregation. S
+    The visualisation of segregation is supported by existing packages and distinguished into local and global plots.
 License: Apache License (>= 2)
 Encoding: UTF-8
 LazyData: true
