@@ -21,15 +21,18 @@ knitr::opts_chunk$set(
 <!-- badges: start -->
 <!-- badges: end -->
 
-The goal of segue is to ...
+The goal of segue is to assist R users with the selection, computation and visualisation of urban segregation. 
+
+This package is a community-led initiative with a strong stance on AI: we are committed to avoid its use and make use of our own collectively diverse skillsets and social networks instead. More on the [Segue community](https://github.com/segue-community). 
+
 
 ## Installation
 
 You can install the development version of segue from [GitHub](https://github.com/) with:
 
-``` r
+``` {r}
 # install.packages("pak")
-pak::pak("SEGUE-Project/segue")
+pak::pak("segue-community/segue")
 ```
 
 ## Example
@@ -41,22 +44,3 @@ This is a basic example which shows you how to solve a common problem:
 library(segue)
 ## basic example code
 ```
-
-What is special about using `README.qmd` instead of just `README.md`? You can include R chunks like so:
-
-```{r}
-#| label: cars
-summary(cars)
-```
-
-You'll still need to render `README.qmd` regularly, to keep `README.md` up-to-date. `devtools::build_readme()` is handy for this.
-
-You can also embed plots, for example:
-
-```{r}
-#| label: pressure
-#| echo: false
-plot(pressure)
-```
-
-In that case, don't forget to commit and push the resulting figure files, so they display on GitHub and CRAN.

@@ -8,7 +8,13 @@
 
 <!-- badges: end -->
 
-The goal of segue is to …
+The goal of segue is to assist R users with the selection, computation
+and visualisation of urban segregation.
+
+This package is a community-led initiative with a strong stance on AI:
+we are committed to avoid its use and make use of our own collectively
+diverse skillsets and social networks instead. More on the [Segue
+community](https://github.com/segue-community).
 
 ## Installation
 
@@ -17,7 +23,21 @@ You can install the development version of segue from
 
 ``` r
 # install.packages("pak")
-pak::pak("SEGUE-Project/segue")
+pak::pak("segue-community/segue")
+#> ! Using bundled GitHub PAT. Please add your own PAT using `gitcreds::gitcreds_set()`.
+#> 
+#> → Package library at '/Users/ccottineau/Library/R/arm64/4.6/library'.
+#> → Will install 1 package.
+#> → Will download 1 package with unknown size.
+#> + segue   0.1.0 👷🏾‍♂️🔧 ⬇ (GitHub: 42d9e53)
+#> ℹ Getting 1 pkg with unknown size
+#> ✔ Got segue 0.1.0 (source) (30.76 kB)
+#> ℹ Packaging segue 0.1.0
+#> ✔ Packaged segue 0.1.0 (609ms)
+#> ℹ Building segue 0.1.0
+#> ✔ Built segue 0.1.0 (800ms)
+#> ✔ Installed segue 0.1.0 (github::segue-community/segue@42d9e53) (26ms)
+#> ✔ 1 pkg: added 1, dld 1 (NA B) [8.8s]
 ```
 
 ## Example
@@ -28,27 +48,3 @@ This is a basic example which shows you how to solve a common problem:
 library(segue)
 ## basic example code
 ```
-
-What is special about using `README.qmd` instead of just `README.md`?
-You can include R chunks like so:
-
-``` r
-summary(cars)
-#>      speed           dist       
-#>  Min.   : 4.0   Min.   :  2.00  
-#>  1st Qu.:12.0   1st Qu.: 26.00  
-#>  Median :15.0   Median : 36.00  
-#>  Mean   :15.4   Mean   : 42.98  
-#>  3rd Qu.:19.0   3rd Qu.: 56.00  
-#>  Max.   :25.0   Max.   :120.00
-```
-
-You’ll still need to render `README.qmd` regularly, to keep `README.md`
-up-to-date. `devtools::build_readme()` is handy for this.
-
-You can also embed plots, for example:
-
-<img src="man/figures/README-pressure-1.png" style="width:100.0%" />
-
-In that case, don’t forget to commit and push the resulting figure
-files, so they display on GitHub and CRAN.
