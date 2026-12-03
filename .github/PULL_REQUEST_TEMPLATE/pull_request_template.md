@@ -10,7 +10,7 @@
 
 Please be as clear and concise as possible in your description of what the PR is about. 
 
-## Which part of the package development does this PR contribute to? (check all applicable)
+## Which part of the package development does this PR contribute to?
 
 Use the labels on the right: `vizu`, `routemap`, `new index`, `framework`, `proximity_function`, `environment_function`, `architecture`, `stewardship`.
 
