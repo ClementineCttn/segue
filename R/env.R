@@ -1,0 +1,1 @@
+# Functions to determine allocate environments
