@@ -1,6 +1,5 @@
 ## What type of PR is this? (check all applicable)
 
-- [ ] Group (sub-)task
 - [ ] Added Feature
 - [ ] Bug Fix
 - [ ] Optimization/Refactoring
