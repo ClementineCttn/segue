@@ -1,1 +1,1 @@
-# Functions to determine allocate environments
+# Functions to determine local environments
