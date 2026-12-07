@@ -26,7 +26,6 @@ See [Github's guidance on linking issues to pull requests](https://docs.github.c
 
 ## Status of the PR?
 
-- [ ] Fully-formed, ready to be merged.
 - [ ] Final Draft, an autonomous proposition to be reviewed.
 - [ ] First Draft, I have an idea but I need help realising it: assign [Clémentine](https://github.com/ClementineCttn), [Claudiu](https://github.com/cforgaci) or [Ignacio](https://github.com/iurriayanez) on the right panel and we'll find the right person to support you)
 
@@ -37,3 +36,10 @@ _We encourage you to keep the code coverage percentage at 75% and above._
 - [ ] No, and this is why: _please replace this line with details on why tests
       have not been included_
 - [ ] I need help with writing tests
+
+
+
+## Added entry in changelog?
+_For user-facing changes, **manually** add a line describing the changes in [NEWS.md](/NEWS.md), under the unreleased heading, in the relevant categories: `added`, `changed`, `fixed`, `Deprecated`, `Removed`, `Security`. cf. [keepachangelog.com](https://keepachangelog.com/en/1.1.0/)
+
+- [ ] Yes
