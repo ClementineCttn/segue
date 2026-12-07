@@ -4,7 +4,7 @@
 - [ ] Bug Fix
 - [ ] Optimization/Refactoring
 - [ ] Documentation Update
-- [ ] Maintainance
+- [ ] Maintenance
 
 
 ## Description
