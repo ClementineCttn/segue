@@ -40,6 +40,6 @@ _We encourage you to keep the code coverage percentage at 75% and above._
 
 
 ## Added entry in changelog?
-_For user-facing changes, **manually** add a line describing the changes in [NEWS.md](/NEWS.md), under the unreleased heading, in the relevant categories: `added`, `changed`, `fixed`, `Deprecated`, `Removed`, `Security`. cf. [keepachangelog.com](https://keepachangelog.com/en/1.1.0/)
+_For user-facing changes, **manually** add a line describing the changes in [NEWS.md](/NEWS.md), under the unreleased heading, in the relevant categories_: `Added`, `Changed`, `Fixed`, `Deprecated`, `Removed`, `Security`. cf. [keepachangelog.com](https://keepachangelog.com/en/1.1.0/)
 
 - [ ] Yes
