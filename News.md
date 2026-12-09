@@ -9,10 +9,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - .R files architecture (package design)
 - package description
 <<<<<<< HEAD
+<<<<<<< HEAD
 - index inventory files (data, bibtex, readme)
 =======
 - index inventory files (data, readme, bibtex)
 >>>>>>> 7fa8016 (create changelog file)
+=======
+- index inventory files (data, bibtex, readme)
+>>>>>>> 6dbb809 (resolve changelog conflicts)
 
 ### Changed
 
@@ -24,7 +28,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - workshop material
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 
 >>>>>>> 7fa8016 (create changelog file)
+=======
+>>>>>>> 6dbb809 (resolve changelog conflicts)
 ### Security
