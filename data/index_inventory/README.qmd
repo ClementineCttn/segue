@@ -56,9 +56,9 @@ The index inventory is the foundation on which the `segue` package assists R use
 ### R implementations
 
 - In segue: indicates whether the segregation index can be computed within the `segue` R package [@segue].
-- In_OasisR: indicates whether the segregation index can be computed within the `OasisR` R package [@tivadar2019oasisr].
+- In_OasisR: indicates whether the segregation index can be computed within the `OasisR` R package [@tivadar_oasisr_2019].
 - In_divseg: indicates whether the segregation index can be computed within the `divseg` R package [@divseg].
-- In_segregation: indicates whether the segregation index can be computed within the `segregation` R package [@elbers2023method].	
+- In_segregation: indicates whether the segregation index can be computed within the `segregation` R package [@elbers_method_2023].	
 - In_seg: indicates whether the segregation index can be computed within the `seg` R package [@hong2014seg].	
 - In_mutualinf: indicates whether the segregation index can be computed within the `mutualinf` R package [@fuentealba2023mutualinf].
 - In_ineq: indicates whether the segregation index can be computed within the `ineq` R package [@zeileis2009package].	
